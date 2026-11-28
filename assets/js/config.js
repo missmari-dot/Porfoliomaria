@@ -5,12 +5,12 @@ const PortfolioConfig = {
     // Personal information
     personal: {
         name: "Mariama Koulibaly",
-        title: "Étudiante en Génie Logiciel",
-        email: "mariama.koulibaly@email.com",
-        phone: "+221 77 484 93 07",
-        location: "Sénégal",
+        title: "Developpeuse Full Stack Junior | Master Data Science & IA",
+        email: "mariama.koulibaly.587@gmail.com",
+        location: "Dakar, Senegal",
         linkedin: "https://www.linkedin.com/in/mariama-koulibaly-892a83370/",
-        github: "https://github.com/missmari-dot"
+        github: "https://github.com/missmari-dot",
+        portfolio: "https://missmaridot.github.io/Porfoliomaria/"
     },
     
     // Animation settings

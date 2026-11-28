@@ -1,66 +1,83 @@
-// Project list with categories
+﻿// Project list with categories - Updated from CV
 const TabProject = [
-    
     {
-        link: 'https://github.com/missmari-dot/isi_burger',
-        img: 'assets/imgs/burger.png',
-        alt: 'Système de gestion de commandes',
-        title: 'Isi Burger',
-        desc: 'Site de gestion des commandes pour restaurant avec interface utilisateur intuitive',
-        category: 'web',
-        technologies: ['Laravel']
-    },
-     {
-        link: 'https://github.com/missmari-dot/Portail-Scolaire',
-        img: 'assets/imgs/scolaire.png',
-        alt: 'Système de gestion de commandes',
-        title: 'Portail scolaire',
-        desc: 'Site de gestion des services scolaire pour avec interface utilisateur intuitive',
-        category: 'web',
-        technologies: ['Laravel+Angular']
-    },
-     {
-        link: 'https://github.com/missmari-dot/coca-project',
-        img: 'assets/imgs/coca.png',
-        alt: 'Système de gestion de Stock de boisson',
-        title: 'Coca-project',
-        desc: 'Site de gestion de boissons coca ',
-        category: 'web',
-        technologies: ['J2E']
-    },
-    {
-        link: 'https://github.com/missmari-dot/Bibliotheque-python.git',
-        img: 'assets/imgs/bibi.png',
-        alt: 'Système de gestion de bibliotheque',
-        title: 'Gestion bibliotheque',
-        desc: 'Site de gestion de livres pour biblioteque',
-        category: 'web',
-        technologies: ['python']
+        link: 'https://github.com/missmari-dot/agriculture-data-pipeline',
+        img: 'assets/imgs/Pipeline agricole intelligent du Sénégal.png',
+        alt: 'Pipeline agricole intelligent du Sénégal',
+        title: 'Pipeline Agricole Sénégal',
+        desc: 'Pipeline de données agricoles et climatiques (FAOSTAT, World Bank, NASA POWER) avec chargement dans Google BigQuery et tableau de bord Streamlit — 13 987 observations, complétude 99,79%',
+        category: 'data',
+        technologies: ['Python', 'BigQuery', 'Docker', 'Streamlit', 'Plotly']
     },
     {
         link: 'https://github.com/missmari-dot/pharma-app',
         img: 'assets/imgs/pharma.png',
-        alt: 'Application Pharmacie',
-        title: 'Pharma App',
-        desc: 'Application de réservation de médicaments et d’informations sur les pharmacies (ouvertes, fermées ou de garde)',
+        alt: 'Application PharmaMobile',
+        title: 'PharmaMobile',
+        desc: 'Application de reservation de medicaments et informations sur les pharmacies au Senegal (Localisation, Garde, Horaires)',
         category: 'app',
-        technologies: ['Flutter']
+        technologies: ['Laravel', 'Angular', 'Flutter']
+    },
+    {
+        link: 'https://github.com/missmari-dot/isi_burger',
+        img: 'assets/imgs/burger.png',
+        alt: 'Gestion Commandes IsiBurger',
+        title: 'IsiBurger DevOps',
+        desc: 'Application de commandes de burger avec pipeline CI/CD automatise, containerisation Docker et GitHub Actions',
+        category: 'devops',
+        technologies: ['Laravel', 'GitHub Actions', 'Docker']
     },
     {
         link: 'https://github.com/missmari-dot/academieohada',
         img: 'assets/imgs/ohada.png',
-        alt: 'Académie Rédaction OHADA',
-        title: 'Académie Rédaction OHADA',
-        desc: 'Plateforme web de rédaction de mémoires et d’accompagnement académique pour les étudiants de l’espace OHADA',
+        alt: 'Plateforme redaction de memoire OHADA',
+        title: 'Academie OHADA',
+        desc: 'Solution web de suivi et redaction de memoires academiques pour les etudiants de l\'espace OHADA',
         category: 'web',
         technologies: ['Laravel']
     },
     {
+        link: 'https://github.com/missmari-dot/Portail-Scolaire',
+        img: 'assets/imgs/scolaire.png',
+        alt: 'Portail scolaire administratif',
+        title: 'Portail Scolaire',
+        desc: 'Gestion administrative scolaire multi-profils avec generation de bulletins, suivi des eleves et des notes',
+        category: 'web',
+        technologies: ['Laravel', 'Angular']
+    },
+    {
+        link: 'https://github.com/missmari-dot/etudiantgestion',
+        img: 'assets/imgs/gestion-etablissement.png',
+        alt: 'Application de gestion etablissement',
+        title: 'Gestion Etablissement',
+        desc: 'Backend API REST robuste de gestion d\'etablissement scolaire avec Spring Boot et architecture en couches',
+        category: 'web',
+        technologies: ['Spring Boot', 'Java']
+    },
+    {
+        link: 'https://github.com/missmari-dot/coca-project',
+        img: 'assets/imgs/coca.png',
+        alt: 'Gestion de stock boissons',
+        title: 'Gestion de Stock',
+        desc: 'Application desktop de suivi des stocks de boissons avec interface graphique Java EE',
+        category: 'web',
+        technologies: ['Java EE', 'J2E']
+    },
+    {
         link: 'https://github.com/missmari-dot/Data_Cleaning',
         img: 'assets/imgs/data.png',
-        alt: 'Nettoyage de données',
-        title: 'Data Cleaning',
-        desc: 'Plateforme de prétraitements des données avant leur utilisation (Valeurs manquantes, abberantes, outliers',
+        alt: 'Pretraitement de donnees Python',
+        title: 'Data Cleaning Pipeline',
+        desc: 'Pipeline de nettoyage et analyse exploratoire de jeux de donnees (valeurs manquantes, aberrantes, outliers)',
+        category: 'data',
+        technologies: ['Python', 'Pandas', 'NumPy']
+    },
+    {
+        link: 'https://github.com/missmari-dot/Bibliotheque-python.git',
+        img: 'assets/imgs/bibi.png',
+        alt: 'Systeme de gestion de bibliotheque',
+        title: 'Gestion Bibliotheque',
+        desc: 'Application web de gestion de livres et d\'emprunts pour bibliotheque universitaire',
         category: 'web',
         technologies: ['Python']
     },
