@@ -9,7 +9,7 @@
   var ROLES = [
     'Développeuse logiciel web et applications',
     'Data Engineer junior',
-    'Étudiante en Master 2 Génie logiciel',
+    'Étudiante en Master 2 Data Science et Intelligence Artificielle',
     'Bienvenue sur mon portfolio ✨'
   ];
 
